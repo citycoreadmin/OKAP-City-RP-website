@@ -28,7 +28,7 @@ export function SiteProvider({ children }: { children: React.ReactNode }) {
 }
 
 export function Logo() {
-  return <Link href="/" className="logo" aria-label="OKAP CITY RP home"><Image className="logo-img" src="/images/okap-logo.jpg" alt="" width={1536} height={1024} quality={90} sizes="72px"/><span className="logo-words">OKAP <b>CITY RP</b></span></Link>;
+  return <Link href="/" className="logo" aria-label="DREAM CITY RP home"><Image className="logo-img" src="/images/dream-logo-transparent.webp" alt="DREAM CITY RP" width={640} height={562} quality={90} sizes="80px"/></Link>;
 }
 
 const socialAccounts = [
@@ -46,7 +46,7 @@ function SocialIcon({ name }: { name: string }) {
 }
 
 export function SocialLinks({ className }: { className: string }) {
-  return <div className={className} aria-label="Official social media">{socialAccounts.map(account => <a key={account.name} href={account.href} target="_blank" rel="noopener noreferrer" aria-label={`${account.name} — OKAP CITY RP`} title={account.name}><SocialIcon name={account.name}/></a>)}</div>;
+  return <div className={className} aria-label="Official social media">{socialAccounts.map(account => <a key={account.name} href={account.href} target="_blank" rel="noopener noreferrer" aria-label={`${account.name} — DREAM CITY RP`} title={account.name}><SocialIcon name={account.name}/></a>)}</div>;
 }
 
 function isActive(pathname: string, route: string) {
@@ -169,7 +169,7 @@ function CommunityCards() {
 function SocialCards() {
   const t = useCopy();
   return <div className="social-grid">{socialAccounts.map(account => <Reveal className="social-card" key={account.name}>
-    <a href={account.href} target="_blank" rel="noopener noreferrer" aria-label={`${t.followButton} on ${account.name} — OKAP CITY RP`}>
+    <a href={account.href} target="_blank" rel="noopener noreferrer" aria-label={`${t.followButton} on ${account.name} — DREAM CITY RP`}>
       <span className={`social-card-icon social-${account.name.toLowerCase()}`}><SocialIcon name={account.name}/></span>
       <span className="social-card-platform">{account.name}</span>
       <span className="social-card-action">{t.followButton}<ArrowUpRight size={16}/></span>
@@ -184,7 +184,7 @@ export function PublicPage({ page }: { page: PageKey }) {
   return <Shell><main id="main" className="public-page">
     <section className="page-hero"><div className="page-hero-art" aria-hidden="true"/><div className="wrap page-hero-content"><span className="section-label">{t.pageIntro}</span><h1>{title}</h1><p>{description}</p></div></section>
     <section className="section wrap page-content">
-      {page === "roadmap" ? <Roadmap language={language} labels={t}/> : page === "community" ? <><div className="development-notice"><span className="badge">{t.underDevelopment}</span><p>{t.developmentText}</p></div><CommunityCards/></> : page === "download" ? <div className="platform-grid">{["iOS", "Android", "Windows", "macOS"].map((platform, i) => <div className="platform-card" key={platform}><div className="platform-top"><span>{t.platform} / 0{i + 1}</span><ArrowUpRight size={18}/></div><h2>{platform}</h2><div className="platform-status"><span>{t.availability}</span><strong>{t.coming}</strong></div><p>{t.unavailable}</p><Link className="news-community-link" href="/community">{t.joinCommunity} <ArrowUpRight size={15}/></Link></div>)}</div> : page === "news" || page === "gallery" ? <div className="page-placeholder"><span className="placeholder-index">{t.underDevelopment}</span><h2>{page === "news" ? t.newsTitle : t.galleryTitle}<span>.</span></h2><p>{page === "news" ? t.developmentText : `${description} ${t.trailerIntro}`}</p><Link className="news-community-link" href="/community">{t.joinCommunity} <ArrowUpRight size={15}/></Link></div> : <div className="page-placeholder"><span className="placeholder-index">OKAP CITY RP</span><h2>{t.coming}<span>.</span></h2><p>{description}</p></div>}
+      {page === "roadmap" ? <Roadmap language={language} labels={t}/> : page === "community" ? <><div className="development-notice"><span className="badge">{t.underDevelopment}</span><p>{t.developmentText}</p></div><CommunityCards/></> : page === "download" ? <div className="platform-grid">{["iOS", "Android", "Windows", "macOS"].map((platform, i) => <div className="platform-card" key={platform}><div className="platform-top"><span>{t.platform} / 0{i + 1}</span><ArrowUpRight size={18}/></div><h2>{platform}</h2><div className="platform-status"><span>{t.availability}</span><strong>{t.coming}</strong></div><p>{t.unavailable}</p><Link className="news-community-link" href="/community">{t.joinCommunity} <ArrowUpRight size={15}/></Link></div>)}</div> : page === "news" || page === "gallery" ? <div className="page-placeholder"><span className="placeholder-index">{t.underDevelopment}</span><h2>{page === "news" ? t.newsTitle : t.galleryTitle}<span>.</span></h2><p>{page === "news" ? t.developmentText : `${description} ${t.trailerIntro}`}</p><Link className="news-community-link" href="/community">{t.joinCommunity} <ArrowUpRight size={15}/></Link></div> : <div className="page-placeholder"><span className="placeholder-index">DREAM CITY RP</span><h2>{t.coming}<span>.</span></h2><p>{description}</p></div>}
       <TextLink href="/">{t.back}</TextLink>
     </section>
   </main></Shell>;

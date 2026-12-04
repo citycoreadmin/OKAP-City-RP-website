@@ -65,12 +65,12 @@ function CustomPackage() {
   return <Reveal className="coin-card custom-card gold-frame">
     <div className="coin-card-top"><span>{c.label}</span><span className="coin-soon">{t.storeSoon}</span></div>
     <div className="custom-body">
-      <div className="custom-coins" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <i key={i} className="oc-coin" style={{ animationDelay: `${-i * .7}s` }}><b>OC</b></i>)}</div>
+      <div className="custom-coins" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <i key={i} className="dc-coin" style={{ animationDelay: `${-i * .7}s` }}><b>DC</b></i>)}</div>
       <div className="custom-form">
         <h3>{c.title}</h3>
         <p className="coin-kind">{c.text}</p>
-        <label htmlFor="custom-oc">{c.input}</label>
-        <input id="custom-oc" className="custom-input" type="text" inputMode="numeric" pattern="[0-9]*" dir="ltr" autoComplete="off" placeholder={formatCoins(min, t.storeSep)}
+        <label htmlFor="custom-dc">{c.input}</label>
+        <input id="custom-dc" className="custom-input" type="text" inputMode="numeric" pattern="[0-9]*" dir="ltr" autoComplete="off" placeholder={formatCoins(min, t.storeSep)}
           value={value} onChange={e => setValue(e.target.value.replace(/\D/g, "").slice(0, 6))} aria-invalid={value !== "" && !valid}/>
         <p className={`custom-hint ${value !== "" && !valid ? "custom-hint-error" : ""}`} role="status">{fill(value !== "" && !valid ? c.invalid : c.hint)}</p>
         <div className="custom-total"><span>{c.total}</span><Price price={valid ? customTotal(amount) : "0.00"}/></div>

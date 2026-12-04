@@ -1,7 +1,7 @@
 import type { Language } from "./content";
 
 /*
- * OKAP CITY RP — Development Roadmap configuration.
+ * DREAM CITY RP — Development Roadmap configuration.
  *
  * This is the single place to update the Roadmap page.
  *
@@ -44,10 +44,10 @@ export const roadmapPhases: RoadmapPhase[] = [
     image: null,
     title: { en: "City Development", fr: "Développement de la ville", ht: "Devlopman vil la", ar: "تطوير المدينة" },
     description: {
-      en: "Building the foundation of OKAP CITY: the map, roads, buildings and neighborhoods.",
-      fr: "Construire les fondations d'OKAP CITY : la carte, les routes, les bâtiments et les quartiers.",
-      ht: "Bati baz OKAP CITY: kat la, wout yo, bilding yo ak katye yo.",
-      ar: "بناء أساس OKAP CITY: الخريطة والطرق والمباني والأحياء.",
+      en: "Building the foundation of DREAM CITY: the map, roads, buildings and neighborhoods.",
+      fr: "Construire les fondations d'DREAM CITY : la carte, les routes, les bâtiments et les quartiers.",
+      ht: "Bati baz DREAM CITY: kat la, wout yo, bilding yo ak katye yo.",
+      ar: "بناء أساس DREAM CITY: الخريطة والطرق والمباني والأحياء.",
     },
     items: {
       en: ["Map", "Roads", "Buildings", "Neighborhoods"],
@@ -107,10 +107,10 @@ export const roadmapPhases: RoadmapPhase[] = [
       ar: "بناء الأنظمة التي يستخدمها اللاعبون يومياً للكسب والتملّك والتعبير عن أنفسهم.",
     },
     items: {
-      en: ["OKAP Coins", "Inventory", "Businesses", "Character customization"],
-      fr: ["OKAP Coins", "Inventaire", "Entreprises", "Personnalisation du personnage"],
-      ht: ["OKAP Coins", "Envantè", "Biznis", "Personalizasyon pèsonaj"],
-      ar: ["عملات OKAP", "المخزون", "الأعمال التجارية", "تخصيص الشخصية"],
+      en: ["DREAM Coins", "Inventory", "Businesses", "Character customization"],
+      fr: ["DREAM Coins", "Inventaire", "Entreprises", "Personnalisation du personnage"],
+      ht: ["DREAM Coins", "Envantè", "Biznis", "Personalizasyon pèsonaj"],
+      ar: ["عملات DREAM", "المخزون", "الأعمال التجارية", "تخصيص الشخصية"],
     },
   },
   {
@@ -139,10 +139,10 @@ export const roadmapPhases: RoadmapPhase[] = [
     image: null,
     title: { en: "Official Game Launch", fr: "Lancement officiel du jeu", ht: "Lansman ofisyèl jwèt la", ar: "الإطلاق الرسمي للعبة" },
     description: {
-      en: "The official launch of OKAP CITY RP.",
-      fr: "Le lancement officiel de OKAP CITY RP.",
-      ht: "Lansman ofisyèl OKAP CITY RP.",
-      ar: "الإطلاق الرسمي للعبة OKAP CITY RP.",
+      en: "The official launch of DREAM CITY RP.",
+      fr: "Le lancement officiel de DREAM CITY RP.",
+      ht: "Lansman ofisyèl DREAM CITY RP.",
+      ar: "الإطلاق الرسمي للعبة DREAM CITY RP.",
     },
     items: { en: [], fr: [], ht: [], ar: [] },
   },

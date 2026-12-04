@@ -4,7 +4,7 @@ export type PackageKind = "pile" | "stack" | "bag" | "briefcase" | "container";
 
 export const packageKinds: PackageKind[] = ["pile", "stack", "bag", "briefcase", "briefcase", "container"];
 
-export const storeSlugs = coinPackages.map(pkg => `${pkg.coins}-oc`);
+export const storeSlugs = coinPackages.map(pkg => `${pkg.coins}-dc`);
 
 // Product renders and the vehicle banner activate automatically when these
 // files exist in public/images/store (detected at build time by next.config.ts).

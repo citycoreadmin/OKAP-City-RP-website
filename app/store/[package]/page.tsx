@@ -6,7 +6,7 @@ export const dynamicParams = false;
 export function generateStaticParams() { return storeSlugs.map(slug => ({ package: slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ package: string }> }) {
   const slug = (await params).package;
-  return { title: storeSlugs.includes(slug) ? `${slug.replace("-oc", "")} OKAP Coins` : "OKAP Coins Store" };
+  return { title: storeSlugs.includes(slug) ? `${slug.replace("-dc", "")} DREAM Coins` : "DREAM Coins Store" };
 }
 export default async function Page({ params }: { params: Promise<{ package: string }> }) {
   const slug = (await params).package;

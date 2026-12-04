@@ -1,4 +1,4 @@
 import { StorePage } from "@/components/store";
 
-export const metadata = { title: "OKAP Coins Store" };
+export const metadata = { title: "DREAM Coins Store" };
 export default function Page() { return <StorePage />; }

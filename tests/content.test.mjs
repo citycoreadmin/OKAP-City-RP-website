@@ -53,7 +53,7 @@ test("official social accounts are linked in the navigation, and footer", async 
   assert.ok(component.includes('className="menu-socials"'));
   assert.ok(component.includes('className="footer-socials"'));
   assert.ok(component.includes('target="_blank" rel="noopener noreferrer"'));
-  assert.equal(copy.en.followTitle, "STAY CONNECTED WITH OKAP CITY RP");
+  assert.equal(copy.en.followTitle, "STAY CONNECTED WITH DREAM CITY RP");
 });
 
 test("Arabic toggles the document into right-to-left layout", async () => {
@@ -72,7 +72,7 @@ test("website has no authentication, administration, or database dependencies", 
   await assert.rejects(access(new URL("../lib/supabase.ts", import.meta.url)));
 });
 
-test("store shows six OKAP Coins packages as coming soon with no purchase flow", async () => {
+test("store shows six DREAM Coins packages as coming soon with no purchase flow", async () => {
   assert.ok(routes.includes("/store"));
   for (const language of ["ht", "en", "fr", "ar"]) {
     assert.ok(copy[language].pages.store);

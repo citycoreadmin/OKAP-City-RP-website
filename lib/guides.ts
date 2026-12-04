@@ -30,10 +30,10 @@ export const guides: Guide[] = [
       ar: "شكّل مستقبل المدينة من خلال الخدمة العامة والقيادة.",
     },
     role: {
-      en: "The Government is the civic leadership of OKAP CITY. It is planned as the faction that guides city policy, represents residents and works alongside the other public services.",
-      fr: "Le Gouvernement est la direction civique d'OKAP CITY. Il est prévu comme la faction qui oriente la politique de la ville, représente les habitants et collabore avec les autres services publics.",
-      ht: "Gouvènman an se lidèchip sivik OKAP CITY. Li planifye kòm faksyon ki gide politik vil la, reprezante rezidan yo epi travay ansanm ak lòt sèvis piblik yo.",
-      ar: "الحكومة هي القيادة المدنية لمدينة OKAP. من المخطط أن تكون الفصيل الذي يوجّه سياسة المدينة ويمثل السكان ويعمل مع الخدمات العامة الأخرى.",
+      en: "The Government is the civic leadership of DREAM CITY. It is planned as the faction that guides city policy, represents residents and works alongside the other public services.",
+      fr: "Le Gouvernement est la direction civique d'DREAM CITY. Il est prévu comme la faction qui oriente la politique de la ville, représente les habitants et collabore avec les autres services publics.",
+      ht: "Gouvènman an se lidèchip sivik DREAM CITY. Li planifye kòm faksyon ki gide politik vil la, reprezante rezidan yo epi travay ansanm ak lòt sèvis piblik yo.",
+      ar: "الحكومة هي القيادة المدنية لمدينة DREAM. من المخطط أن تكون الفصيل الذي يوجّه سياسة المدينة ويمثل السكان ويعمل مع الخدمات العامة الأخرى.",
     },
     responsibilities: {
       en: ["Provide leadership and direction for the city.", "Represent residents and public institutions.", "Coordinate with police, medics, justice and other services."],
@@ -59,10 +59,10 @@ export const guides: Guide[] = [
       ar: "احمِ المجتمع وأنفذ القانون.",
     },
     role: {
-      en: "The Police Department is planned as the primary law enforcement faction, keeping OKAP CITY safe and responding to incidents across the city.",
-      fr: "La Police est prévue comme la principale faction d'application de la loi, chargée d'assurer la sécurité d'OKAP CITY et d'intervenir dans toute la ville.",
-      ht: "Depatman Lapolis la planifye kòm prensipal faksyon ki fè lalwa respekte, pou kenbe OKAP CITY an sekirite epi reponn ak ensidan nan tout vil la.",
-      ar: "من المخطط أن تكون الشرطة فصيل إنفاذ القانون الرئيسي، تحافظ على أمن مدينة OKAP وتستجيب للحوادث في أنحاء المدينة.",
+      en: "The Police Department is planned as the primary law enforcement faction, keeping DREAM CITY safe and responding to incidents across the city.",
+      fr: "La Police est prévue comme la principale faction d'application de la loi, chargée d'assurer la sécurité d'DREAM CITY et d'intervenir dans toute la ville.",
+      ht: "Depatman Lapolis la planifye kòm prensipal faksyon ki fè lalwa respekte, pou kenbe DREAM CITY an sekirite epi reponn ak ensidan nan tout vil la.",
+      ar: "من المخطط أن تكون الشرطة فصيل إنفاذ القانون الرئيسي، تحافظ على أمن مدينة DREAM وتستجيب للحوادث في أنحاء المدينة.",
     },
     responsibilities: {
       en: ["Patrol the city and respond to calls.", "Enforce the law and protect residents.", "Work with the Department of Justice and emergency services."],
@@ -88,10 +88,10 @@ export const guides: Guide[] = [
       ar: "اخدم بانضباط وكن مستعداً عندما تحتاجك المدينة.",
     },
     role: {
-      en: "The Army is planned as the disciplined defense force of OKAP CITY, ready to support the city in serious situations.",
-      fr: "L'Armée est prévue comme la force de défense disciplinée d'OKAP CITY, prête à soutenir la ville dans les situations graves.",
-      ht: "Lame a planifye kòm fòs defans disiplinen OKAP CITY, pare pou sipòte vil la nan sitiyasyon grav.",
-      ar: "من المخطط أن يكون الجيش قوة الدفاع المنضبطة لمدينة OKAP، جاهزاً لدعم المدينة في المواقف الخطيرة.",
+      en: "The Army is planned as the disciplined defense force of DREAM CITY, ready to support the city in serious situations.",
+      fr: "L'Armée est prévue comme la force de défense disciplinée d'DREAM CITY, prête à soutenir la ville dans les situations graves.",
+      ht: "Lame a planifye kòm fòs defans disiplinen DREAM CITY, pare pou sipòte vil la nan sitiyasyon grav.",
+      ar: "من المخطط أن يكون الجيش قوة الدفاع المنضبطة لمدينة DREAM، جاهزاً لدعم المدينة في المواقف الخطيرة.",
     },
     responsibilities: {
       en: ["Maintain discipline and readiness.", "Support the city during major incidents.", "Follow a clear chain of command."],
@@ -146,10 +146,10 @@ export const guides: Guide[] = [
       ar: "لبِّ النداء واعتنِ بمن يحتاجون إلى المساعدة.",
     },
     role: {
-      en: "Medics are planned as the emergency medical service of OKAP CITY, responding to injuries and emergencies.",
-      fr: "Les secours médicaux sont prévus comme le service médical d'urgence d'OKAP CITY, intervenant lors de blessures et d'urgences.",
-      ht: "Medik yo planifye kòm sèvis medikal ijans OKAP CITY, ki reponn ak blese ak ijans.",
-      ar: "من المخطط أن يكون المسعفون خدمة الطوارئ الطبية في مدينة OKAP، يستجيبون للإصابات وحالات الطوارئ.",
+      en: "Medics are planned as the emergency medical service of DREAM CITY, responding to injuries and emergencies.",
+      fr: "Les secours médicaux sont prévus comme le service médical d'urgence d'DREAM CITY, intervenant lors de blessures et d'urgences.",
+      ht: "Medik yo planifye kòm sèvis medikal ijans DREAM CITY, ki reponn ak blese ak ijans.",
+      ar: "من المخطط أن يكون المسعفون خدمة الطوارئ الطبية في مدينة DREAM، يستجيبون للإصابات وحالات الطوارئ.",
     },
     responsibilities: {
       en: ["Respond to medical emergencies.", "Treat and transport patients.", "Support other services at incident scenes."],
@@ -175,10 +175,10 @@ export const guides: Guide[] = [
       ar: "ادعم العدالة وتعامل مع النظام القانوني.",
     },
     role: {
-      en: "The Department of Justice is planned as the legal branch of OKAP CITY, where cases are handled and fairness is upheld.",
-      fr: "Le Département de la Justice est prévu comme la branche juridique d'OKAP CITY, où les affaires sont traitées et l'équité défendue.",
-      ht: "Depatman Jistis la planifye kòm branch legal OKAP CITY, kote yo trete ka yo epi defann jistis.",
-      ar: "من المخطط أن تكون وزارة العدل الجهة القانونية في مدينة OKAP، حيث تُعالج القضايا وتُصان العدالة.",
+      en: "The Department of Justice is planned as the legal branch of DREAM CITY, where cases are handled and fairness is upheld.",
+      fr: "Le Département de la Justice est prévu comme la branche juridique d'DREAM CITY, où les affaires sont traitées et l'équité défendue.",
+      ht: "Depatman Jistis la planifye kòm branch legal DREAM CITY, kote yo trete ka yo epi defann jistis.",
+      ar: "من المخطط أن تكون وزارة العدل الجهة القانونية في مدينة DREAM، حيث تُعالج القضايا وتُصان العدالة.",
     },
     responsibilities: {
       en: ["Handle legal cases and proceedings.", "Uphold fairness under the law.", "Work with police, the FBI and government."],
@@ -204,10 +204,10 @@ export const guides: Guide[] = [
       ar: "اعثر على طريقك الخاص واجعل المدينة موطنك.",
     },
     role: {
-      en: "Civilian Life is the foundation of OKAP CITY: residents building their own stories, relationships and daily routines.",
-      fr: "La vie civile est le fondement d'OKAP CITY : des habitants qui construisent leurs propres histoires, relations et routines.",
-      ht: "Lavi sivil se fondasyon OKAP CITY: rezidan k ap bati pwòp istwa yo, relasyon yo ak woutin chak jou yo.",
-      ar: "الحياة المدنية هي أساس مدينة OKAP: سكان يبنون قصصهم وعلاقاتهم وروتينهم اليومي.",
+      en: "Civilian Life is the foundation of DREAM CITY: residents building their own stories, relationships and daily routines.",
+      fr: "La vie civile est le fondement d'DREAM CITY : des habitants qui construisent leurs propres histoires, relations et routines.",
+      ht: "Lavi sivil se fondasyon DREAM CITY: rezidan k ap bati pwòp istwa yo, relasyon yo ak woutin chak jou yo.",
+      ar: "الحياة المدنية هي أساس مدينة DREAM: سكان يبنون قصصهم وعلاقاتهم وروتينهم اليومي.",
     },
     responsibilities: {
       en: ["Create a character and a personal story.", "Respect the city's rules and other players.", "Interact with every faction."],
@@ -233,10 +233,10 @@ export const guides: Guide[] = [
       ar: "ابنِ مشروعاً وحقق طموحاتك.",
     },
     role: {
-      en: "Businesses are planned as the economic engine of OKAP CITY, giving players the chance to run and grow ventures.",
-      fr: "Les entreprises sont prévues comme le moteur économique d'OKAP CITY, permettant aux joueurs de gérer et développer leurs projets.",
-      ht: "Biznis yo planifye kòm motè ekonomik OKAP CITY, ki bay jwè yo chans pou dirije epi grandi antrepriz yo.",
-      ar: "من المخطط أن تكون الأعمال محرك اقتصاد مدينة OKAP، وتمنح اللاعبين فرصة إدارة المشاريع وتنميتها.",
+      en: "Businesses are planned as the economic engine of DREAM CITY, giving players the chance to run and grow ventures.",
+      fr: "Les entreprises sont prévues comme le moteur économique d'DREAM CITY, permettant aux joueurs de gérer et développer leurs projets.",
+      ht: "Biznis yo planifye kòm motè ekonomik DREAM CITY, ki bay jwè yo chans pou dirije epi grandi antrepriz yo.",
+      ar: "من المخطط أن تكون الأعمال محرك اقتصاد مدينة DREAM، وتمنح اللاعبين فرصة إدارة المشاريع وتنميتها.",
     },
     responsibilities: {
       en: ["Run and promote a venture.", "Serve customers and employees.", "Follow the city's rules and laws."],
@@ -262,10 +262,10 @@ export const guides: Guide[] = [
       ar: "أبقِ المدينة في حركة وصِل بين سكانها.",
     },
     role: {
-      en: "Transportation Services are planned to keep residents and goods moving across OKAP CITY.",
-      fr: "Les services de transport sont prévus pour faire circuler habitants et marchandises à travers OKAP CITY.",
-      ht: "Sèvis transpò yo planifye pou kenbe rezidan ak machandiz yo ap sikile nan tout OKAP CITY.",
-      ar: "من المخطط أن تُبقي خدمات النقل السكان والبضائع في حركة عبر مدينة OKAP.",
+      en: "Transportation Services are planned to keep residents and goods moving across DREAM CITY.",
+      fr: "Les services de transport sont prévus pour faire circuler habitants et marchandises à travers DREAM CITY.",
+      ht: "Sèvis transpò yo planifye pou kenbe rezidan ak machandiz yo ap sikile nan tout DREAM CITY.",
+      ar: "من المخطط أن تُبقي خدمات النقل السكان والبضائع في حركة عبر مدينة DREAM.",
     },
     responsibilities: {
       en: ["Transport passengers and goods.", "Drive safely and follow traffic laws.", "Support businesses and residents."],

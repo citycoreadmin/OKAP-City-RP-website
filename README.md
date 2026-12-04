@@ -1,6 +1,6 @@
-# OKAP CITY RP
+# DREAM CITY RP
 
-The public website for OKAP CITY RP, an original cinematic roleplay project currently in development. The cityscape is original conceptual artwork, not official game footage.
+The public website for DREAM CITY RP, an original cinematic roleplay project currently in development. The cityscape is original conceptual artwork, not official game footage.
 
 ## Local development
 

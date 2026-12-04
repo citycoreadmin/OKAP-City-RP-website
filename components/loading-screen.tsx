@@ -37,7 +37,7 @@ export function LoadingScreen({ label }: { label: string }) {
   }, [phase]);
 
   if (phase === "done") return null;
-  const logo = "/images/okap-logo-transparent.webp";
+  const logo = "/images/dream-logo-transparent.webp";
   const logoUrl = `url(${process.env.NEXT_PUBLIC_BASE_PATH || ""}${logo})`;
   return <div className={`loader ${phase === "leaving" ? "loader-leaving" : ""}`} role="status" aria-live="polite" aria-label={label}>
     <div className="loader-smoke" aria-hidden="true"><span/><span/><span/></div>
@@ -51,7 +51,7 @@ export function LoadingScreen({ label }: { label: string }) {
         <span className="ld-ring ld-ring-streak"/>
         <span className="ld-ring ld-ring-streak ld-ring-streak-2"/>
         <div className="ld-logo">
-          <Image className="ld-logo-img" src={logo} alt="" width={717} height={729} priority sizes="(max-width:767px) 200px, 280px"/>
+          <Image className="ld-logo-img" src={logo} alt="" width={640} height={562} priority sizes="(max-width:767px) 200px, 280px"/>
           <span className="ld-sweep"/>
           <span className="ld-spark ld-spark-1"/><span className="ld-spark ld-spark-2"/><span className="ld-spark ld-spark-3"/>
         </div>
