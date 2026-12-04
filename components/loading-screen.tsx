@@ -51,7 +51,7 @@ export function LoadingScreen({ label }: { label: string }) {
         <span className="ld-ring ld-ring-streak"/>
         <span className="ld-ring ld-ring-streak ld-ring-streak-2"/>
         <div className="ld-logo">
-          <Image className="ld-logo-img" src={logo} alt="" width={640} height={562} priority sizes="(max-width:767px) 200px, 280px"/>
+          <Image className="ld-logo-img" src={logo} alt="" width={640} height={562} priority sizes="(max-width:767px) 150px, 220px"/>
           <span className="ld-sweep"/>
           <span className="ld-spark ld-spark-1"/><span className="ld-spark ld-spark-2"/><span className="ld-spark ld-spark-3"/>
         </div>
